@@ -1,4 +1,4 @@
-## Twitter_Data_Analysis
+## Twitter Data Analysis
 Various codes to get tweets using Tweepy Package in Python
 
 ## File Structure:
